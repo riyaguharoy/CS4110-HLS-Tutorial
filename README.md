@@ -1,5 +1,7 @@
 # Using HLS with Zybo Zynq-7000 development board
 
+#Hardware, High Level Synthesis, and Software Implementation of the One-Time Pad Stream Cipher
+
 ## Table of Contents
 
 * [Introduction](#introduction)
